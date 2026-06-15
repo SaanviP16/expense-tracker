@@ -1,0 +1,39 @@
+.sidebar{
+    width:220px;
+    min-height:100vh;
+    background:#1f2a40;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:white;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.sidebar a:hover{
+    background:#4e73df;
+}
+
+.logout-btn{
+    width:100%;
+    background:#e74a3b;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.logout-btn:hover{
+    background:#c0392b;
+}

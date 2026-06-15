@@ -1,0 +1,49 @@
+.add-container{
+    flex:1;
+    padding:30px;
+    background:#f4f6f9;
+}
+
+.add-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    width:500px;
+}
+
+.add-card h1{
+    margin-bottom:25px;
+}
+
+.add-card input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+.add-card button{
+    width:100%;
+    background:#4e73df;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.add-card button:hover{
+    background:#2e59d9;
+}
+select{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    font-size:16px;
+}

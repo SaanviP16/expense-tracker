@@ -1,0 +1,35 @@
+.dashboard-container{
+    flex:1;
+    padding:30px;
+    background:#f4f6f9;
+}
+
+.welcome-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.info-card{
+    background:white;
+    width:220px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.info-card h3{
+    color:#4e73df;
+}
+
+.info-card p{
+    color:#555;
+}
